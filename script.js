@@ -100,7 +100,7 @@ if (inquiryForm) inquiryForm.addEventListener('submit', async event => {
     }
   } catch (error) {
     status.className = 'form-note form-error';
-    status.textContent = 'Your inquiry could not be sent. Please try again or email music.by.elink@gmail.com.';
+    status.textContent = 'We could not confirm delivery. Your inquiry may already have reached Elin. Please email music.by.elink@gmail.com to confirm before submitting again. Your details have been kept below.';
     button.disabled = false;
     button.textContent = originalButtonText;
   }
