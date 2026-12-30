@@ -44,7 +44,7 @@ if (inquiryForm) {
   const eventTypeSelect = inquiryForm.elements.namedItem('type');
   document.querySelectorAll('a[href="#contact"]').forEach(link => {
     link.addEventListener('click', () => {
-      eventTypeSelect.value = link.dataset.eventType || '';
+      eventTypeSelect.value = link.dataset.eventType || inquiryForm.dataset.defaultEventType || '';
     });
   });
 }
